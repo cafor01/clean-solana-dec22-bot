@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)
-![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/cafor01/clean-solana-dec22-bot/rank.svg)
-![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/cafor01/clean-solana-dec22-bot/reward.svg)
+[![make.fun · u-luna-dev-clean-hourly-solana-7ff27998](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/cafor01/clean-solana-dec22-bot/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/cafor01/clean-solana-dec22-bot/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
 
 Link: https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998
 
